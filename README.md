@@ -119,6 +119,7 @@ Check that the Pi sees the servo board: `i2cdetect -y 1` should show address `40
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-ball-balancing-plate-robot/bill-of-material.html) - click straight through to each part.
 - [Bill of Material (PDF)](docs/Ball-Balancing%20Plate%20Robot%20%28Raspberry%20Pi%2C%20Vision%20PID%29%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Ball-Balancing%20Plate%20Robot%20%28Raspberry%20Pi%2C%20Vision%20PID%29%20-%20remix%20-%20Build%20Guide.pdf)
 

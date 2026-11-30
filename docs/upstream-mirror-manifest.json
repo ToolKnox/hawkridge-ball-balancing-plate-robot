@@ -1,0 +1,636 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/I-M-Robotics-Lab/Ball-Balancing-Robot",
+ "commit": "d06e5fd1875e59af8c36c0d4a2fe780470a6ace3",
+ "tree": "7f2fc0ee6c5ba391151108bf7227488010e9a441",
+ "commit_date": "2026-09-29T03:55:05Z",
+ "files": [
+  {
+   "path": "BOM and Instructions/BOM & Wiring Instructions.xlsx",
+   "bytes": 505429,
+   "git_blob_sha": "728787092df761fd25d0cc0770dbd98f5b600852",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a3a7fb9dfd6e261772d260ed110cb5730f3633b7993e2904c14575cd671cc193"
+  },
+  {
+   "path": "BOM and Instructions/Top Ring Drill Template For Acrylic.PDF",
+   "bytes": 36332,
+   "git_blob_sha": "179e85694e17d346a4de71cd82504f687d7e3685",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c68f9266583aec0a04a7fefbdb01722682ea89902bccb5687132bc019eb6791"
+  },
+  {
+   "path": "Ballbot HMI.desktop",
+   "bytes": 243,
+   "git_blob_sha": "c88ee47f514c52a24ce07a86109ff359d9cc7a81",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d7ba964d17cd07ad59f880faa2f50db51217c84053b66a00f8bed045e406502"
+  },
+  {
+   "path": "LICENSE.txt",
+   "bytes": 35149,
+   "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4841,
+   "git_blob_sha": "128559b73bfb53663663b4b66576eb28c357d6f7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1233f11e5c6d06e7c12fb32290a5ada011381b5e5c3b990a6cbda9d801f51b5a"
+  },
+  {
+   "path": "ballbot/config/calibration.json",
+   "bytes": 402,
+   "git_blob_sha": "8d17d4f64be2d2fde07ee3f3ea3a3edf5ce33fa4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1292812e139745c03fc3979201115e204da90b08f75f4e17729d9173035d936e"
+  },
+  {
+   "path": "ballbot/config/camera.json",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/config/debug.json",
+   "bytes": 137,
+   "git_blob_sha": "83000413e48207205855ba1518fc26d930dd8822",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "69ecd962af98db7d94f982bfbf7c2e3e7efcb04802a96791b0dc1bc9669dab9a"
+  },
+  {
+   "path": "ballbot/config/pid.json",
+   "bytes": 91,
+   "git_blob_sha": "0c29114ebab8eb57e32e475867860cedbbc5024a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "836c7b9ed81da0e8095ef16ec78646f68265f478c75c493ce828e6b788d7fdf1"
+  },
+  {
+   "path": "ballbot/legacy/config/calibration_stable.json",
+   "bytes": 354,
+   "git_blob_sha": "9393647e292dada304db282d3b3d2d5bd1a2c878",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "085b63cfdadb09b36b557229bbca067a89a7e5ff104fe96b0de3089306310bab"
+  },
+  {
+   "path": "ballbot/logs/gui.log",
+   "bytes": 332,
+   "git_blob_sha": "bd95fea3ec60fe6d5e6f2605a102e480705af32a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3db5628283fc29516c7f2c4751b1dd94c7fa4151bd9840816865f7a02ead56f"
+  },
+  {
+   "path": "ballbot/logs/hmi.log",
+   "bytes": 9969,
+   "git_blob_sha": "92da7aa2169871b98a3a1280a01ae3b758a96024",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "127d05356af832bcafb0a302753bb682216967d4eb16f7d2635b5b33abf2c145"
+  },
+  {
+   "path": "ballbot/logs/install.log",
+   "bytes": 77,
+   "git_blob_sha": "f0278a579a7e8ef929cdc0fbdceaafa72c5f7260",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fa97ec0e811923feab14a10136f3d37b3ed95ecf418bb5e3d504d160dd415342"
+  },
+  {
+   "path": "ballbot/logs/rt old",
+   "bytes": 23321,
+   "git_blob_sha": "fe33c551f2854d9801b4b399848bbadf04bf1cba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dc510ad4435768b4e2cd73cf666da0ecde5fe96df496bb08c3370d7605ed7ab1"
+  },
+  {
+   "path": "ballbot/logs/runtime.log",
+   "bytes": 23939,
+   "git_blob_sha": "79da9ba74ed22632630ce2302bb000484754dd39",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a0b143a57ae83ca2e1ef73a960a38fb4286dd1dbf595a80678e3c515ec908a7"
+  },
+  {
+   "path": "ballbot/logs/webui.log",
+   "bytes": 1645,
+   "git_blob_sha": "a1e30d60a425b2cf29f8f8d8a821386c2916a792",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e00fe061ee43f2c01645bbec35b5ba5dd5d5f983f7161d77d784428604ccc9ee"
+  },
+  {
+   "path": "ballbot/requirements-apt.txt",
+   "bytes": 220,
+   "git_blob_sha": "bf05f8b73b04c8d3d74c7e6ce933adfdc49cf517",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "113e6d156ad8f0a90b1f1836d2bff46a8edcc933592cc619f54fbc72ea403954"
+  },
+  {
+   "path": "ballbot/requirements.txt",
+   "bytes": 111,
+   "git_blob_sha": "a95dc75500fb11e90533cc8696bfed18ea973a69",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8659ced863627f595467d85fa2aeb972229da9e64150553dd4fb538218aa9b4b"
+  },
+  {
+   "path": "ballbot/scripts/Install.sh",
+   "bytes": 1298,
+   "git_blob_sha": "9ec6425dad585acd64c77f04c5941c7d9cd99d11",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "530443b8faa55c16eb38230324891629521e5559f0d07e8f7a2eb50802f724a7"
+  },
+  {
+   "path": "ballbot/scripts/run_hmi.sh",
+   "bytes": 904,
+   "git_blob_sha": "9f3037a944d84f4b06f44c3c0425e715538fc542",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "35fed12667743b13bd067b34fe8c7949225121668b9b839f8bb524ab70762f53"
+  },
+  {
+   "path": "ballbot/src/ballbot/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/__pycache__/__init__.cpython-313.pyc",
+   "bytes": 145,
+   "git_blob_sha": "01c57cbc58cd0260a5813ea00b2b7b1075f27989",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "52d71ee0519c1c4ad47167241acd1632f02d0ea380eaa0c4b965095257f49734"
+  },
+  {
+   "path": "ballbot/src/ballbot/hmi/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/hmi/__main__.py",
+   "bytes": 82,
+   "git_blob_sha": "4fc74f1a2c20046c31c5856bb0e7b5662897da68",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c27bbb10ba851459130fdfbe65a08cc6dfb2be57f897964e467a387bc02c1b0e"
+  },
+  {
+   "path": "ballbot/src/ballbot/hmi/__pycache__/__init__.cpython-313.pyc",
+   "bytes": 149,
+   "git_blob_sha": "009036a63c939e7a7d621bbda31b3bfab02e9d5a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "de03920ec902c27018ae4f93f5bd02811a79099d69457104158f6e1522c5dbcc"
+  },
+  {
+   "path": "ballbot/src/ballbot/hmi/__pycache__/__main__.cpython-313.pyc",
+   "bytes": 275,
+   "git_blob_sha": "be1fdc15d4f2303e976fbf89889e9bae757f82dc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cd20fd5b47679688c080514c749fc36e21aff7b0ebfbee56d533425f18664677"
+  },
+  {
+   "path": "ballbot/src/ballbot/hmi/__pycache__/main.cpython-313.pyc",
+   "bytes": 17090,
+   "git_blob_sha": "e8bb56565cf5f5045e53eb1db82a2327e6c96c94",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c410e081e9b7c225fc6c9221ce72d8e6b91547ee8b898e007f511ffe45a467a8"
+  },
+  {
+   "path": "ballbot/src/ballbot/hmi/main.py",
+   "bytes": 12393,
+   "git_blob_sha": "4d0d77fce8cbdba50f39d2f36e665002c68eef4d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a69964f26f92855bbe57920dbda262d573659fd47b99866a418092bd8eb42b2"
+  },
+  {
+   "path": "ballbot/src/ballbot/logs/jog.log",
+   "bytes": 214,
+   "git_blob_sha": "0cc2dbc476e1ae446e9731d61cd3b7bb1daca8ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d30d384157c8bcbeb90167d079cbb9da3305d1e1a5e15ea6580d136c3a7a8cb"
+  },
+  {
+   "path": "ballbot/src/ballbot/logs/runtime.log",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/logs/webui.log",
+   "bytes": 321,
+   "git_blob_sha": "0946d5233222033fdcf96a848f97d09af16393de",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9bcd45349f5db8502e6f4234552af0d966c3d1e22c7dfbe20c7bef7acae68284"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/PID.py",
+   "bytes": 3033,
+   "git_blob_sha": "19c77ab2d49d91d3bf7ea4a1a17b0ed4325e744e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dfbaf7430db144fde465d881e69747cee67f42ce402a297cb2d0ec70fd29edd5"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/PID.cpython-313.pyc",
+   "bytes": 4103,
+   "git_blob_sha": "f57d3dba8e4fdeb76dfa875c67c3e56cde210542",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5701ee7eb0e235b9665ab2c22f1a6fc45d6d8d0a60c7b2e203f3c137474a9c2f"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/__init__.cpython-313.pyc",
+   "bytes": 153,
+   "git_blob_sha": "0d27b58bcf84ffee6451458bb8e792e1c0dd9cd8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1c836a5adfc477dee257a59577fe233b0d197eacb01413a18f1df5d4973cc5b6"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/calibration.cpython-313.pyc",
+   "bytes": 12421,
+   "git_blob_sha": "00cbb09c999256fc040e503ad68f5dce3560ec48",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "951c06c4e83f322da90eca7ac403475f879bd3eb6cefc9ea885dc0e6c1f73963"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/camera.cpython-313.pyc",
+   "bytes": 7381,
+   "git_blob_sha": "1a4a1b318b549bbb1b23136dca2bd2a79615edd5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "63e3f53150c1b034d6e5c00cf7c9c2ed7d1a0aecfa2ce22b752b7a93a6a58e54"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/controller.cpython-313.pyc",
+   "bytes": 14868,
+   "git_blob_sha": "e0ff69c4d965ca7e86b1b300f873ccbdc85ca8ab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7bfebd13ddeb79552a8f20ebec7d5dfff1a364414b4254f7d96cd71431429e27"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/debug_overlay.cpython-313.pyc",
+   "bytes": 2128,
+   "git_blob_sha": "a16eda8a31f3e10070706b372a471598756db404",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5076103df8f43e3d547f0eed2588dc67e16d1763c59b5e5095861bd5a8057a5c"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/jog.cpython-313.pyc",
+   "bytes": 8330,
+   "git_blob_sha": "c23d0d4d9e28a47615698868ee0ce2be15ed4d8d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9e3d7d1618ec8e818e0ffc7c13143ef98c454d10a368a39e00527624650285d"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/main.cpython-313.pyc",
+   "bytes": 13058,
+   "git_blob_sha": "3175d10f428e7a42bb3cbdd93c870512399c8423",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ee0193fed9725b7dc520c36fd0d2a3cee3df1eb06092de704f9ab284d5e2ea88"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/__pycache__/robotKinematics.cpython-313.pyc",
+   "bytes": 16865,
+   "git_blob_sha": "03c596610c2582dd12b4280b907b38b54ca14971",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "efa88ff9e9493c9c6c5e8e57084c87a61073832975765d2238098a90e75a0912"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/calibration.py",
+   "bytes": 9106,
+   "git_blob_sha": "aa0b4e0b2a43dba0c264300037955b204583ab74",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a6f50277e205d48e25fb8ebdad81ff68f701b9a9e2094e21b022c16286f6ecd2"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/camera.py",
+   "bytes": 4399,
+   "git_blob_sha": "7fc5640e96b122c617c85543b00273fbe9b7777b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2b61f6546c03cafee0b450774dc3b973a1a84257d7fe2d93f5173d9f37392a31"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/controller.py",
+   "bytes": 9618,
+   "git_blob_sha": "bf231f1b7200c6520fb5a1926787dd644ce88f2e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "968f12f100ed766a770e8d2e65707c1e406fcfd959fecbade89d70f4c8ca65fd"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/debug_overlay.py",
+   "bytes": 1068,
+   "git_blob_sha": "887610136976548a4e916978f163643aed0295bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "df814d599f56195a211e7092e55ed18355c0ebc1fd4f647ff06fa61cf511ddd0"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/jog.py",
+   "bytes": 6175,
+   "git_blob_sha": "ed685c68ac4630f09abc7c89d433347606faaafb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "103203930210699f879fc0e4813e0e8fdb63707d0448b474aa4865cf6a84feb8"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/main.py",
+   "bytes": 9642,
+   "git_blob_sha": "a77c9e3f753808484c8a7288faae07d2d31ee036",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a4bfff63cc1eb6d056142fb552f48390a64fb96d1fdb7225afba3a80b18fff71"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/paths.py",
+   "bytes": 495,
+   "git_blob_sha": "5481694835ff1b330cf4d0fae201c059821c5795",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "46e5c7944f4a3496a311345de0a9bedae15afeef48800e91ade9d996b7fec569"
+  },
+  {
+   "path": "ballbot/src/ballbot/runtime/robotKinematics.py",
+   "bytes": 7932,
+   "git_blob_sha": "1b4804fbd65d59c86cb32b7fb8dbc5c04756bac3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "33d88d84dd09ea6ec0ca316dd949d37e1ac00429f38f423144cff5a4f5b56f24"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/__pycache__/__init__.cpython-313.pyc",
+   "bytes": 151,
+   "git_blob_sha": "3430c4324426b75440ca5e8ae67b65f5d17e3f33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74beec1afc8d7c3014a208ff797bf46a80835abc9c22b1e800540cf82ee8cb0b"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/pyqt_gui/GUI.py",
+   "bytes": 19036,
+   "git_blob_sha": "cb19f883d8befb3893a06dbab1d711d7b4bf733d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c08f6d9fe0a20af46cc4b00a6d8cd8df57f8b2defbc4a0da0c953e75ef346f7f"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/pyqt_gui/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/pyqt_gui/__pycache__/GUI.cpython-313.pyc",
+   "bytes": 30583,
+   "git_blob_sha": "ebf844efc7f5d592bc05272b6daf7e5dde735ab5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "012199ce8386ef1ccb1da444198528496d6da80194a2f5f842b41de53119113d"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/pyqt_gui/__pycache__/__init__.cpython-313.pyc",
+   "bytes": 160,
+   "git_blob_sha": "cf0ec89b7a76e70ba3ab71247ce4a056e2cc026f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4fe69de6316adf31106e649a390a721f86280c81eaff309d4f26c7e164362f26"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/webui/__init__.py",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/webui/__pycache__/__init__.cpython-313.pyc",
+   "bytes": 157,
+   "git_blob_sha": "9ea9e5309fba187ce890da6539585bed06220cdc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82e8e6b87a13e9f6243b7a4b70b4d86ed68656da2c9901c3a2bda2aa93380b38"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/webui/__pycache__/app.cpython-313.pyc",
+   "bytes": 7072,
+   "git_blob_sha": "671807bbed3e7fe2acaf4d23dd0c56652acc9c5d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1bf739789ed1c72903dcde91458e7d7ca50e7db5e959daae763167e2e6acef2"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/webui/app.py",
+   "bytes": 3480,
+   "git_blob_sha": "32b83592b12af0aadab06779b65d364c055484c7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "539c4d412cd0230598c9977c6a2cef499bba7d2a17bac54ecd79f1383fc02380"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/webui/static/main.js",
+   "bytes": 9288,
+   "git_blob_sha": "5150de3da322846e5b7fc71080a753969c9f8191",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "229d82ef5a7ed39f78d55d400b3458a7397579168655e18b4235d0c214b015dd"
+  },
+  {
+   "path": "ballbot/src/ballbot/tools/webui/templates/index.html",
+   "bytes": 4050,
+   "git_blob_sha": "298c0c9fc2c4d2065dc926d340e20e7ea33b864b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "203b237852c08c3169fd4b9b9867ee7e0d5d503dc17578fc965e8e5f944b74c9"
+  },
+  {
+   "path": "model/Base v9.step",
+   "bytes": 235343,
+   "git_blob_sha": "07b511c92769c193b4085f899e808c5a25609f38",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8d447b55ec6a89fa47158ca470ee4479d037a1bcd5700bbbe707bbe6edadbf5c"
+  },
+  {
+   "path": "model/Bottom Plate Revised Holes R4.STL",
+   "bytes": 715284,
+   "git_blob_sha": "e00229f2d4e5dcd8f657c249d9828f4420dcd1b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "abac62a84e167f8e097666ba48654cc32bb0e93fc0a8ecb5c29ec53c26410267"
+  },
+  {
+   "path": "model/Bottom v2.step",
+   "bytes": 206181,
+   "git_blob_sha": "59b09fdae2ff8ae15a67879df557dd832d8862c0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ceadf3267aaa9f661a9097b7341c0e43216d3ab55cf5bc85e1e8f0781b6d30d7"
+  },
+  {
+   "path": "model/Camera_Mount v4.step",
+   "bytes": 74347,
+   "git_blob_sha": "d7dc21500138ffddeb01fe9c51157c6e7b9bc6ef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0371b6f4cf94c3ba2e35b6336fe012079d91c9db39c078f6555a4eefa289a5e9"
+  },
+  {
+   "path": "model/Link1 v7.step",
+   "bytes": 28095,
+   "git_blob_sha": "d8ca8cfbe874e01ebca0337b38988632fc508286",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e41490799705b5aac932afa9243aae0da150a94337cfed8ba7e30954f6a4ea5"
+  },
+  {
+   "path": "model/Link2 v9.step",
+   "bytes": 18766,
+   "git_blob_sha": "24d5a9c18831def231707684e30b4703581925d5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7500e99b5df6ddb1a4677d121fbd49da01f791a0e35a314e9171a436515105bb"
+  },
+  {
+   "path": "model/Middle v2.step",
+   "bytes": 38769,
+   "git_blob_sha": "5be7c7e569cae9d28f95e145ada68ecd2cf27523",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f182bd6b49d28f0114a46be4aa96b81971826a571a93a0e17761d193bb3e8a9"
+  },
+  {
+   "path": "model/Print.3mf",
+   "bytes": 615136,
+   "git_blob_sha": "bbc5ad0412c7bdf2d767a96c0c59a8105a16588a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "84ea3f26d5bb5105e602a990633069b935dfeff7f3490b9561adffcc62c8d144"
+  },
+  {
+   "path": "model/model.zip",
+   "bytes": 1308388,
+   "git_blob_sha": "bfeac39ef82c4b7725c462b110f44355489385a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5401d570bfd1f080e50f91564ba8829aba5147c5150b42d242dc7547afeeb8ae"
+  },
+  {
+   "path": "model/top_panel v5.step",
+   "bytes": 41973,
+   "git_blob_sha": "80bbb2b6b9f68a52bffff652486622c99a7abc26",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7f6299b853ab6faadc4ed1c01618b5819a9d3349587ce6ecd53dae3fb1676ba3"
+  },
+  {
+   "path": "model/top_ring v2.step",
+   "bytes": 136419,
+   "git_blob_sha": "92818f73576254e6b4cca0df798d805ffcdfa473",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bcb72f3a3406970ad671cd59ed0c6456be9bf9dd905c4b25b0077ded8c2de593"
+  },
+  {
+   "path": "pictures/1.png",
+   "bytes": 2011604,
+   "git_blob_sha": "395952a957be71ce56ddaaae80d3149245a81afb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d67dd100de5449ca49dfcf774e382815ade2d518831debfc494f9ffc1cf3ce66"
+  },
+  {
+   "path": "pictures/2.png",
+   "bytes": 2666857,
+   "git_blob_sha": "3c631fc37b33a88c630cf4a6dc1f4aec1df0a4da",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4fcbcc557de2542a8c8614e2dddea5f752d665ed63122fb539ec9e6ccea47520"
+  },
+  {
+   "path": "pictures/3.png",
+   "bytes": 1692539,
+   "git_blob_sha": "e4ff139742c009b205dc0c60aa6fbbe87943d9af",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "24531baf4576e4c813e9656452bd57347041100f1ea0f12231879f53a2f3f8df"
+  },
+  {
+   "path": "pictures/4.JPG",
+   "bytes": 1722757,
+   "git_blob_sha": "8f01f76afab093d73a13d7ce0bf37b5dda1c58e2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "37a8654392690fbe08f8851059fafbeedfba7452a62053a2d38860fb0628bee4"
+  },
+  {
+   "path": "pictures/5.JPG",
+   "bytes": 1791171,
+   "git_blob_sha": "bc7b32be1480f3110beabc39f643ceafbd3a06d1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dd8151848ec6f2572ae1ff469dba7a83e1455079a2d5dd1f891294cf6d470a6f"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": []
+}
